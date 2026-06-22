@@ -48,9 +48,9 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
   });
 
   const addresses = {
-    ltc: 'ltc1qylkzxp5je6rvh3zk8wzx7296c03tx50xzclhzc',
-    usdt: '0x0f0a432329fb538cf347e83c212b9647b6132bd0',
-    usdc: '0x0F0A432329Fb538CF347E83c212B9647B6132bD0'
+    ltc: 'NOT ACTIVE',
+    usdt: 'NOT ACTIVE',
+    usdc: 'NOT ACTIVE'
   };
 
   useEffect(() => {
@@ -346,7 +346,7 @@ Time: ${now.toLocaleString()}`;
           <div className="flex items-center gap-2">
             <Wallet className="w-5 h-5 text-red-500" />
             <h2 className="text-lg font-bold text-white">
-              Complete Payment
+              Complete Payment (PAYMENT NOT AVAILABLE )
             </h2>
           </div>
           <button onClick={onClose} className="text-gray-400 hover:text-white">
